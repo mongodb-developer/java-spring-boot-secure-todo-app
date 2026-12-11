@@ -9,6 +9,9 @@ This repository contains the source code for a secure RESTful API that leverages
 - Java 17 or higher
 - Spring Boot (Latest stable version as of tutorial writing)
 - MongoDB Atlas
+  * Register for a free [MongoDB Atlas account](https://www.mongodb.com/products/platform/atlas-database): A cloud-based MongoDB account for creating your database and managing data.
+  * Or [create an Atlas Ephemeral Cluster](https://www.mongodb.com/docs/atlas/tutorial/create-ephemeral-cluster/), a temporary Atlas Free cluster that you can claim within 7 days to convert into a standard Free cluster.
+
 - Microsoft EntraID for OAuth2
 - Apache Maven (Latest stable version as of tutorial writing)
 - OpenAPI 3 for API documentation
